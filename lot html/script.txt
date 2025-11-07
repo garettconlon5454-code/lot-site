@@ -1,0 +1,30 @@
+// small utility JS for mobile nav + form demo + year filler
+
+function toggleMobileNav(){
+  const el = document.getElementById('mobileNav');
+  if (!el) return;
+  el.style.display = el.style.display === 'flex' ? 'none' : 'flex';
+}
+
+/* demo contact handler (no backend) */
+function handleContact(e){
+  e.preventDefault();
+  const form = e.target;
+  const name = form.name.value.trim();
+  const email = form.email.value.trim();
+  const message = form.message.value.trim();
+
+  // simple UI feedback
+  alert("Thanks, " + (name || "there") + "! Your message is received locally. Replace this handler with a backend or a service like Formspree to accept real messages.");
+  form.reset();
+  return false;
+}
+
+/* set copyright years */
+document.addEventListener('DOMContentLoaded', () => {
+  const y = new Date().getFullYear();
+  document.getElementById('year')?.appendChild(document.createTextNode(y));
+  document.getElementById('year2')?.appendChild(document.createTextNode(y));
+  document.getElementById('year3')?.appendChild(document.createTextNode(y));
+  document.getElementById('year4')?.appendChild(document.createTextNode(y));
+});

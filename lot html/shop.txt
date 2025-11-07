@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LOT★ — Shop</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">LOT<span class="star">★</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link active">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-label="open menu" onclick="toggleMobileNav()">☰</button>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="shop-hero">
+      <h1 class="section-title">Shop</h1>
+      <p class="section-sub">All items — launching soon. For now each product will say “Coming soon”.</p>
+    </section>
+
+    <section class="products">
+      <div class="product-grid wide">
+        <!-- Larger grid for shop page; no real images per request -->
+        <article class="product-card large">
+          <div class="product-media coming-soon">COMING SOON</div>
+          <div class="product-body">
+            <h3 class="product-title">Core Tee</h3>
+            <div class="price">—</div>
+            <a class="product-link" href="#">Details</a>
+          </div>
+        </article>
+
+        <article class="product-card large">
+          <div class="product-media coming-soon">COMING SOON</div>
+          <div class="product-body">
+            <h3 class="product-title">Straight Pant</h3>
+            <div class="price">—</div>
+            <a class="product-link" href="#">Details</a>
+          </div>
+        </article>
+
+        <article class="product-card large">
+          <div class="product-media coming-soon">COMING SOON</div>
+          <div class="product-body">
+            <h3 class="product-title">Signature Jacket</h3>
+            <div class="price">—</div>
+            <a class="product-link" href="#">Details</a>
+          </div>
+        </article>
+
+        <article class="product-card large">
+          <div class="product-media coming-soon">COMING SOON</div>
+          <div class="product-body">
+            <h3 class="product-title">Essential Hat</h3>
+            <div class="price">—</div>
+            <a class="product-link" href="#">Details</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="left">© <span id="year2"></span> LOT<span class="star">★</span></div>
+      <div class="right"><a href="contact.html">Contact</a> · <a href="about.html">About</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

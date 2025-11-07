@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LOT★ — Home</title>
+
+  <!-- Google Fonts: geometric sans + elegant serif -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">LOT<span class="star">★</span></a>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="menu-btn" aria-label="open menu" onclick="toggleMobileNav()">☰</button>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <h1 class="hero-title"><span>LOT<span class="star">★</span></span></h1>
+        <p class="hero-sub">Minimal clothing. Thoughtfully made. Coming soon.</p>
+        <div class="hero-cta">
+          <a class="btn-outline" href="shop.html">Explore the shop</a>
+          <a class="btn" href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <!-- big airy visual placeholder (no real images per request) -->
+        <div class="visual-card">
+          <div class="visual-text">New drop • Coming soon</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured">
+      <h2 class="section-title">Featured</h2>
+      <p class="section-sub">A preview of what’s coming — clean cuts, soft fabrics.</p>
+
+      <div class="product-grid">
+        <!-- product cards show large image area but say 'Coming soon' as requested -->
+        <article class="product-card">
+          <div class="product-media coming-soon">COMING SOON</div>
+          <div class="product-body">
+            <h3 class="product-title">Core Tee</h3>
+            <div class="price">—</div>
+            <a class="product-link" href="shop.html">View</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media coming-soon">COMING SOON</div>
+          <div class="product-body">
+            <h3 class="product-title">Straight Pant</h3>
+            <div class="price">—</div>
+            <a class="product-link" href="shop.html">View</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media coming-soon">COMING SOON</div>
+          <div class="product-body">
+            <h3 class="product-title">Signature Jacket</h3>
+            <div class="price">—</div>
+            <a class="product-link" href="shop.html">View</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media coming-soon">COMING SOON</div>
+          <div class="product-body">
+            <h3 class="product-title">Essential Hat</h3>
+            <div class="price">—</div>
+            <a class="product-link" href="shop.html">View</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="left">© <span id="year"></span> LOT<span class="star">★</span></div>
+      <div class="right"><a href="contact.html">Contact</a> · <a href="about.html">About</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

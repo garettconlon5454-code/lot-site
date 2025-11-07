@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LOT★ — About</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">LOT<span class="star">★</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-label="open menu" onclick="toggleMobileNav()">☰</button>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main class="container about-container">
+    <section>
+      <h1 class="section-title">About LOT<span class="star">★</span></h1>
+      <p class="lead">LOT★ is a minimal clothing brand focusing on clean silhouettes and premium materials. We're building thoughtfully — launch coming soon.</p>
+
+      <div class="about-grid">
+        <div>
+          <h3 class="about-title">Design</h3>
+          <p>Minimal, modern, and intentional. We favor neutral palettes and clean lines.</p>
+        </div>
+        <div>
+          <h3 class="about-title">Quality</h3>
+          <p>Durable fabrics and simple construction for long wear.</p>
+        </div>
+        <div>
+          <h3 class="about-title">Sustainability</h3>
+          <p>Whenever possible, components and manufacturing partners are selected with environmental impact in mind.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="left">© <span id="year3"></span> LOT<span class="star">★</span></div>
+      <div class="right"><a href="contact.html">Contact</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

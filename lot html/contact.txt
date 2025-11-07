@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LOT★ — Contact</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">LOT<span class="star">★</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <button class="menu-btn" aria-label="open menu" onclick="toggleMobileNav()">☰</button>
+    </div>
+    <div id="mobileNav" class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main class="container contact-container">
+    <section>
+      <h1 class="section-title">Contact</h1>
+      <p class="section-sub">Questions, press, wholesale — send an email or use the form below.</p>
+
+      <form class="contact-form" onsubmit="handleContact(event)">
+        <label>
+          Name
+          <input type="text" name="name" required placeholder="Your name">
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" required placeholder="you@domain.com">
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" rows="6" placeholder="Say hi — or ask about wholesale"></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Send</button>
+        </div>
+      </form>
+
+      <p class="muted">Or email us directly: <a href="mailto:hello@lotbrand.example">hello@lotbrand.example</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="left">© <span id="year4"></span> LOT<span class="star">★</span></div>
+      <div class="right"><a href="about.html">About</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
